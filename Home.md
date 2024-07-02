@@ -1,5 +1,5 @@
 Welcome to the Generato wiki!
 
-* Todo
+## Todo
 
-[] Move definition of `ParseModeAssociation` somewhere else (maybe `Interface.wl`) to make extension easier
+- [ ] Move definition of `ParseModeAssociation` somewhere else (maybe `Interface.wl`) to make extension easier
